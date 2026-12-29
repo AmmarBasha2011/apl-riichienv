@@ -1,3 +1,5 @@
+Last updated: 2026-12-20
+
 # مكتبة riichienv للغة APL
 
 مكتبة riichienv للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `riichienv`.
